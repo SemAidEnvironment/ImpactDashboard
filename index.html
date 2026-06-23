@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mount Elgon Restoration Landscape</title>
+    <meta
+      name="description"
+      content="A public-facing landscape story for eastern Uganda, built around agroforestry, regenerative agriculture, water systems, and field evidence."
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top">
+          <span class="brand-mark">ML</span>
+          <span class="brand-text">
+            <strong>Mount Elgon</strong>
+            <span>Restoration Landscape</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#landscape">Landscape</a>
+          <a href="#approach">Approach</a>
+          <a href="#story-map">Story Map</a>
+          <a href="#impact">Impact</a>
+          <a href="#evidence">Evidence</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Flagship Landscape 01</p>
+            <h1 id="hero-title"></h1>
+            <p class="hero-summary" id="hero-summary"></p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#approach">See the step approach</a>
+              <a class="button button-secondary" href="#story-map">Explore the map</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel">
+            <p class="panel-label">Landscape in one minute</p>
+            <div class="hero-metrics" id="hero-metrics"></div>
+          </aside>
+        </section>
+
+        <section class="landscape-overview" id="landscape">
+          <div class="section-heading">
+            <p class="section-kicker">Why this landscape matters</p>
+            <h2>A coffee landscape under pressure, with restoration happening in real places.</h2>
+          </div>
+
+          <div class="overview-grid">
+            <div class="overview-copy">
+              <p id="overview-intro"></p>
+              <div class="overview-points" id="overview-points"></div>
+            </div>
+
+            <div class="approach-card">
+              <p class="panel-label">Intervention system</p>
+              <div class="pillar-list" id="pillar-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="approach-section" id="approach">
+          <div class="section-heading">
+            <p class="section-kicker">Step approach</p>
+            <h2>This landscape is not one intervention. It moves through a clear restoration sequence.</h2>
+          </div>
+
+          <div class="approach-intro">
+            <p id="approach-intro"></p>
+          </div>
+
+          <div class="step-grid" id="step-grid"></div>
+        </section>
+
+        <section class="story-map" id="story-map">
+          <div class="section-heading">
+            <p class="section-kicker">Mapped evidence</p>
+            <h2>These field stops show how the four steps appear on the ground across eastern Uganda.</h2>
+          </div>
+
+          <div class="filter-row" id="filter-row" aria-label="Story map step filters"></div>
+
+          <div class="map-layout">
+            <div class="map-card">
+              <div id="map" aria-label="Map of eastern Uganda field stops"></div>
+              <div class="map-overlay">
+                <p>Markers show the restoration step, not just the intervention type.</p>
+              </div>
+            </div>
+
+            <aside class="detail-card" id="stop-detail">
+              <p class="panel-label">Selected stop</p>
+            </aside>
+          </div>
+
+          <div class="story-list" id="story-list"></div>
+        </section>
+
+        <section class="impact-section" id="impact">
+          <div class="section-heading">
+            <p class="section-kicker">Impact signals</p>
+            <h2>These are directional signals from field monitoring, not inflated portfolio claims.</h2>
+          </div>
+
+          <div class="impact-grid" id="impact-grid"></div>
+        </section>
+
+        <section class="evidence-section" id="evidence">
+          <div class="section-heading">
+            <p class="section-kicker">Evidence and credibility</p>
+            <h2>Strong public storytelling works best when it stays honest about what the evidence says.</h2>
+          </div>
+
+          <div class="evidence-layout">
+            <div class="evidence-card">
+              <p class="panel-label">Method note</p>
+              <p id="evidence-note"></p>
+            </div>
+
+            <div class="quote-card" id="quote-card"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p id="footer-copy"></p>
+      </footer>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
